@@ -1,0 +1,57 @@
+<div id="IrukandjiConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button">
+    <div class="content-primary">
+        <div class="verticalSection">
+            <div class="sectionTitleContainer flex align-items-center">
+                <h2 class="sectionTitle">Irukandji Image Optimizer</h2>
+            </div>
+            <p class="textSecondary">Optimize WebUI image delivery by overriding quality and formats.</p>
+            
+            <form id="IrukandjiConfigForm">
+                <div class="inputContainer">
+                    <input is="emby-input" type="number" id="txtTargetQuality" label="Standard Target Quality" min="1" max="100" />
+                    <div class="fieldDescription">The rewritten quality value for lossy images (JPEG/WebP). Recommended range: 20–66.</div>
+                </div>
+
+                <div class="inputContainer">
+                    <input is="emby-input" type="number" id="txtMobileQuality" label="Mobile Target Quality" min="1" max="100" />
+                    <div class="fieldDescription">The quality value used when a mobile client is detected. Recommend lower than standard.</div>
+                </div>
+
+                <div class="flex align-items-center">
+                    <button is="emby-button" type="submit" class="raised button-submit block emby-button">
+                        <span>Save</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="footer textSecondary" style="margin-top: 2em; font-size: 0.85em;">
+            <p><strong>Disclosure:</strong> This plugin was built with LLM assistance. It is designed for Jellyfin 10.11.x.</p>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        var IrukandjiConfig = {
+            pluginId: "f2e3d4c5-b1a2-4c3d-8e9f-0a1b2c3d4e5f"
+        };
+
+        $('#IrukandjiConfigPage').on('pageshow', function () {
+            Dashboard.showLoadingMsg();
+            ApiClient.getPluginConfiguration(IrukandjiConfig.pluginId).then(function (config) {
+                $('#txtTargetQuality').val(config.TargetQuality);
+                $('#txtMobileQuality').val(config.MobileQuality);
+                Dashboard.hideLoadingMsg();
+            });
+        });
+
+        $('#IrukandjiConfigForm').on('submit', function () {
+            Dashboard.showLoadingMsg();
+            ApiClient.getPluginConfiguration(IrukandjiConfig.pluginId).then(function (config) {
+                config.TargetQuality = $('#txtTargetQuality').val();
+                config.MobileQuality = $('#txtMobileQuality').val();
+                ApiClient.updatePluginConfiguration(IrukandjiConfig.pluginId, config).then(Dashboard.processPluginConfigurationUpdateResult);
+            });
+            return false;
+        });
+    </script>
+</div>

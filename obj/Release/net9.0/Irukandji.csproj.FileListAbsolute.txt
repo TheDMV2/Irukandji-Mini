@@ -1,0 +1,12 @@
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.csproj.AssemblyReference.cache
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.AssemblyInfoInputs.cache
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.AssemblyInfo.cs
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.csproj.CoreCompileInputs.cache
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/bin/Release/net9.0/Irukandji.deps.json
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/bin/Release/net9.0/Irukandji.dll
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/bin/Release/net9.0/Irukandji.pdb
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.dll
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/refint/Irukandji.dll
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/Irukandji.pdb
+/Users/fruchle/Downloads/codingshit/Irukandji-Mini/obj/Release/net9.0/ref/Irukandji.dll
